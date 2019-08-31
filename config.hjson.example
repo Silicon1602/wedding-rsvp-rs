@@ -176,7 +176,7 @@
 			# Text on page that thanks user for e-mail
 			"thanks": {
 				"title": "<NAME_1> & <NAME_2> Hochzeit",
-				"h1": "Danke {}!",
+				"h1": "Danke {name}!",
 				"message": "Wir haben deine Nachricht empfangen und haben dir eine E-Mail mit mehr Informationen zukommen lassen.",
 			},
 
