@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>{{ title }}</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--===============================================================================================-->
+	<link rel="icon" type="image/png" href="../images/favicon.gif"/>
+<!--===============================================================================================-->
+	<link rel="stylesheet" type="text/css" href="../css/main.css">
+<!--===============================================================================================-->
+</head>
+<body>
+	<div class="contact1">
+		<div class="container-contact1">
+			<div class="container-message">
+				<h1>{{ h1 }}</h1>
+				{{ message }}
+			</div>
+		</div>
+	</div>
+</body>
+</html>
