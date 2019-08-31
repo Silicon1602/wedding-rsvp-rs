@@ -13,8 +13,6 @@ This [Rust](https://www.rust-lang.org/) and [Rocket.rs](https://rocket.rs) based
     * [Screenshot of spam protection page](#screenshot-of-spam-protection-page)
 * [License](#license)
 
----
-
 ## Features
 
 * **KISS**: Not too many features and fields, no databases, no CAPTCHA.
