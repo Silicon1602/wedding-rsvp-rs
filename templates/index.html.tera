@@ -26,12 +26,12 @@
 					{{ h2 }}
 				</span>
 
-				<div class="wrap-input1 validate-input" data-validate = "Vul aub een naam in">
+                <div class="wrap-input1 validate-input" data-validate = "{{ name_error }}">
 					<input class="input1" type="text" name="name" placeholder="{{ name }}">
 					<span class="shadow-input1"></span>
 				</div>
 
-				<div class="wrap-input1 validate-input" data-validate = "Vul aub een geldig adres in">
+                <div class="wrap-input1 validate-input" data-validate = "{{ email_error }}">
 					<input class="input1" type="text" name="email" placeholder="{{ email }}">
 					<span class="shadow-input1"></span>
 				</div>
@@ -39,7 +39,7 @@
 				<div class="select-box">
 				  <div class="select-box__current" tabindex="1">
 					<span class="shadow-input1"></span>
-				    <div class="select-box__value validate-input" data-validate = "Selecteer aantal gasten"  >
+                    <div class="select-box__value validate-input" data-validate = "{{ guest_error }}"  >
 				      <input class="select-box__input" type="radio" id="255" value="255" name="guests" checked="checked"/>
 				      <p class="select-box__input-text select-box__default-text">{{ num_guests }}</p>
 				    </div>

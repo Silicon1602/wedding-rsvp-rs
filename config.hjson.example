@@ -33,8 +33,8 @@
 
 	languages: {
 		en: {
-			# Email which will be sent to a guest
-			"email": {
+			# Email which will be sent to a guest which will attend
+			"attending_email": {
     				"subject": "You RSVPed to our wedding!",
 
     				"message":
@@ -43,13 +43,34 @@
 
 				<br /><br />
 
-				Thanks for letting us know that you will attent to our wedding.
+				Thanks for letting us know that you will attend to our wedding.
 
 				...
 				''',
 
 				# ICS File to sent with email
-    				"attachment": "<ATTACHMENT>.ics",
+    			"attachment": "<ATTACHMENT>.ics",
+			},
+
+			"not_attending_email": {
+    				"subject": "We received your message :-(",
+
+    				"message":
+				'''
+				Hi {name}!
+				<br /><br />
+                Bummer! You can't attend our wedding.
+				<br /><br />
+                In case you get a free slot in your calendar after all, you are of course still welcome to join us! If that would be the case, please fill out the contact form again.
+				<br /><br />
+				Warm regards, 
+				<br /><br />
+                ...
+
+				''',
+
+				# ICS File to sent with email
+    			"attachment": "",
 			},
 
 			# Text in form
@@ -68,6 +89,9 @@
 				"five_guest": "5 guests",
 				"submit": "Let us know!",
 				"additional_info": "Is there something particular we need to know (for example, will you join us later or do you have allergies)?"
+                "name_error": "Please state a name",
+                "email_error": "Please state a valid email",
+                "guest_error": "Select number of guests"
 			},
 
 			# Text on page that thanks user for e-mail
@@ -82,11 +106,18 @@
 				"title": "<NAME_1> & <NAME_2> Wedding",
 				"h1": "Oops ⁠— excuse us!",
 				"message": "Apparently, you already sent a message less than <NUMBER OF MINUTES> minutes ago. Wait at least <NUMBER OF MINUTES> minutes before attempting to sent another message. Unfortunately, we had to add this feature to our website to protect ourselves from spam. Do you think this is not right? Please send an email to <EMAILADDRESS>.",
+			},
+
+			# Text on page that tells user that something went wrong while sending the email
+			"email_issue": {
+				"title": "<NAME_1> & <NAME_@> Wedding",
+				"h1": "Something went wrong!",
+				"message": "The email could not be sent. The reason for this could be that you provided an invalid email address, that the email address couldn't be recognized as such, or because the receiving email service rejected us. Please shoot us an email at <EMAILADDRESS>. Sorry for the inconvenience!",
 			}
 		},
 		nl: {
-			# Email which will be sent to a guest
-			"email": {
+			# Email which will be sent to a guest which will attend
+			"attending_email": {
     				"subject": "Je hebt je aangemeld voor onze bruiloft!",
 
     				"message":
@@ -102,6 +133,27 @@
 
 				# ICS File to sent with email
     				"attachment": "<ATTACHMENT>.ics",
+			},
+
+			"not_attending_email": {
+    				"subject": "We hebben je bericht ontvangen :-(",
+
+    				"message":
+				'''
+				Hoi {name}!
+				<br /><br />
+                Wat jammer dat het je/jullie niet lukt om erbij te zijn!
+				<br /><br />
+                Mocht de situatie toch nog veranderen, ben je/zijn jullie natuurlijk van harte welkom om alsnog langs te komen. Vul in dat geval het contact formulier opnieuw in om ons hiervan op de hoogte te stellen.
+				<br /><br />
+				Groetjes, 
+				<br /><br />
+				Dennis en Lisanne 
+
+				''',
+
+				# ICS File to sent with email
+    			"attachment": "",
 			},
 
 			# Text in form
@@ -120,6 +172,9 @@
 				"five_guest": "5 gasten",
 				"submit": "Laat ons iets weten!",
 				"additional_info": "Is er iets wat we moeten weten (kom je bijvoorbeeld later of heb je allergiën?"
+                "name_error": "Vul aub een naam in",
+                "email_error": "Vul aub een geldig adres in",
+                "guest_error": "Selecteer aantal gasten"
 			},
 
 			# Text on page that thanks user for e-mail
@@ -134,12 +189,19 @@
 				"title": "<NAME_1> & <NAME_2> Bruiloft",
 				"h1": "Oops ⁠— sorry voor het ongemak!",
 				"message": "Het lijkt erop dat je minder dan <NUMBER OF MINUTES> minuten geleden al eens een bericht verstuurd hebt via deze pagina. Wacht tenminste <NUMBER OF MINUTES> minuten voordat je nog een bericht verstuurd. We moesten deze bescherming helaas op de website zetten ter protectie tegen spam. Denk je dat dit niet klopt? Stuur dan even een e-mail naar <EMAILADDRESS>.",
+			},
+
+			# Text on page that tells user that something went wrong while sending the email
+			"email_issue": {
+				"title": "<NAME_1> & <NAME_@> Bruiloft",
+				"h1": "Iets ging er mis!",
+				"message": "Het is niet gelukt de e-mail te versturen. Dit kan komen omdat het e-mailadres wat je opgegeven hebt niet geldig was, het niet gelukt is het te herkennen, of omdat de ontvangende e-mailservice de e-mail heeft afgewezen. We zouden het fijn vinden als je ons alsnog een berichtje stuurt via <EMAILADDRESS>. Sorry voor het ongemakt!",
 			}
 		},
 		de: {
 
-			# Email which will be sent to a guest
-			"email": {
+			# Email which will be sent to a guest which will attend
+			"attending_email": {
     				"subject": "Du hast dich angemeldet zu unserer Hochzeit!",
 
     				"message":
@@ -153,6 +215,27 @@
 
 				# ICS File to sent with email
     				"attachment": "<ATTACHMENT>.ics",
+			},
+
+			"not_attending_email": {
+    				"subject": "Wir haben deine Nachricht empfangen :-(",
+
+    				"message":
+				'''
+				Hi {name}!
+				<br /><br />
+                Schade, dass du nicht kommen kannst!
+				<br /><br />
+                Wenn sich deine Situation ändern würde, und du trotzdem Zeit hättest, bist du natürlich noch immer herzlich Wilkommen. In diesem Fall würden wir dich jedoch bitten, das Kontaktformular neu auszufüllen.
+				<br /><br />
+				Liebe Grüße, 
+				<br /><br />
+                ...
+
+				''',
+
+				# ICS File to sent with email
+    			"attachment": "",
 			},
 
 			# Text in form
@@ -171,6 +254,9 @@
 				"five_guest": "5 Gäste",
 				"submit": "Formular absenden!",
 				"additional_info": "Gibt es zusätzliche Sachen die wir wissen müssen (kommst du	zum Beispiel später oder hast du Allergien)?"
+                "name_error": "Bitte Namen ergänzen",
+                "email_error": "Bitte gültige Adresse ergänzen",
+                "guest_error": "Bitte Anzahl Gäste angeben"
 			},
 
 			# Text on page that thanks user for e-mail
@@ -185,6 +271,13 @@
 				"title": "<NAME_1> & <NAME_2> Hochzeit",
 				"h1": "Oops ⁠— entschuldigung für die Unannehmlichkeiten!,"
 				"message": "Es sieht danach aus, dass du in den vergangenen <NUMBER OF MINUTES> Minuten versucht hast, mehrere Nachrichten über diese Website zu schicken. Warte bitte wenigstens <NUMBER_OF_MINUTES> Minuten, vor dass du es nochmal versuchst. Wir mussten dies leider in die Seite mit aufnehmen, als Schutz gegen Spam. Glaubst du, dass diese Blockade unzurecht ist? Schicke uns dann eine E-Mail an <EMAILADDRESS>.",
+			},
+
+			# Text on page that tells user that something went wrong while sending the email
+			"email_issue": {
+				"title": "<NAME_1> & <NAME_2> Hochzeit",
+				"h1": "Da ist etwas schief gelaufen!",
+				"message": "Leider ist es nicht gelungen die E-Mail zu verschicken. Der Grund kann sein, dass es keine gültige E-Mail-Adresse war, ich die Addresse nicht erkannt habe, oder weil der empfangende E-Mail-Service die Nachricht nicht angenommen hat. Es wäre gut, wenn du uns die Nachricht direkt an <EMAILADDRESS> schickst. Entschuldigung für die Unannehmlichkeiten!",
 			}
 		}
 	}

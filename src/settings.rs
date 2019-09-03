@@ -32,6 +32,9 @@ pub struct FormStrings {
     pub five_guest: String,
     pub submit: String,
     pub additional_info: String,
+    pub name_error: String,
+    pub email_error: String,
+    pub guest_error: String,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -43,10 +46,12 @@ pub struct MessageStrings {
 
 #[derive(Debug, Serialize, Deserialize)]
 pub struct LanguageStrings {
-    pub email: EmailStrings,
+    pub attending_email: EmailStrings,
+    pub not_attending_email: EmailStrings,
     pub form: FormStrings,
     pub thanks: MessageStrings,
     pub spam:MessageStrings, 
+    pub email_issue:MessageStrings, 
 }
 
 #[derive(Debug, Deserialize)]
