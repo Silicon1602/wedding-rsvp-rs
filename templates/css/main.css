@@ -224,17 +224,10 @@ input.input1 {
   border-radius: 25px;
   padding: 0 30px;
 }
-input.input1 + .shadow-input1 {
-  border-radius: 25px;
-}
-
 textarea.input1 {
   min-height: 150px;
   border-radius: 25px;
   padding: 12px 30px;
-}
-textarea.input1 + .shadow-input1 {
-  border-radius: 25px;
 }
 
 /*---------------------------------------------*/
@@ -286,6 +279,7 @@ textarea.input1 + .shadow-input1 {
   height: 100%;
   box-shadow: 0px 0px 0px 0px;
   color: rgba(189,78,97, 0.3);
+  border-radius: 25px;
 }
 
 .radio-input {

@@ -20,6 +20,7 @@
   box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.1);
   cursor: pointer;
   outline: none;
+  border-radius: 25px;
 }
 .select-box__list li label {
   margin-bottom: 0px;
